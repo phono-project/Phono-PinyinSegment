@@ -1,6 +1,6 @@
 [workspace]
 name = "Phono-PinyinSegment-env"
-version = "0.1.0"
+version = "0.1.1"
 description = "Lightweight pinyin segmentation training environment"
 channels = ["conda-forge", "nvidia"]
 platforms = ["linux-64"]

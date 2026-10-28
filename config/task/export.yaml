@@ -11,7 +11,7 @@ device: cpu
 dtype: float32
 
 model_metadata:
-  version: v1_0-small-alpha02
+  version: v1_1-small-alpha00
   format_version: "1.0"
   layout: BHWC
 

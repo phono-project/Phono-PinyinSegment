@@ -5,7 +5,7 @@ vocabs_config: "./vocabs/config.yaml"
 
 augmentation:
   drop_vowels: 0.2
-  drop_last_vowel: 0.3
+  drop_last_vowel: 0.0
   vowels_droprate: [0.5, 1.0]
 
 shuffle:
