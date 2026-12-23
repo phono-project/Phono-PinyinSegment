@@ -1,6 +1,6 @@
 task_type: export
 
-checkpoint_dir: ./checkpoints/v1_0-small-alpha02/final_model
+checkpoint_dir: ./checkpoints/v1_1-small-alpha00/final_model
 output_dir: ./export_output
 outputs:
   model: pinyin_segment.pte
